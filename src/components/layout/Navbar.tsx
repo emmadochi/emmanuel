@@ -61,13 +61,8 @@ export default function Navbar({ onOpenCalendly }: NavbarProps) {
             {/* Brand Logo */}
             <a
               href="#hero"
-              className="group flex items-center space-x-3 text-slate-100 font-bold text-xl tracking-tight"
+              className="group flex items-center text-slate-100 font-bold text-xl tracking-tight"
             >
-              <div className="relative w-10 h-10 rounded-xl bg-gradient-to-tr from-blue-600 via-cyan-500 to-purple-600 p-[1px] shadow-lg shadow-blue-500/20 group-hover:scale-105 transition-transform duration-300">
-                <div className="w-full h-full bg-slate-950 rounded-[11px] flex items-center justify-center font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-cyan-400">
-                  AV
-                </div>
-              </div>
               <div className="flex flex-col">
                 <span className="font-bold text-slate-100 group-hover:text-blue-400 transition-colors text-base sm:text-lg">
                   {PERSONAL_INFO.name}

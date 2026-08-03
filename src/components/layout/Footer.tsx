@@ -18,12 +18,7 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-12 gap-8 pb-12 border-b border-slate-800/60">
           {/* Brand Col */}
           <div className="md:col-span-5 space-y-4">
-            <a href="#hero" className="flex items-center space-x-3 text-slate-100 font-bold text-xl">
-              <div className="w-9 h-9 rounded-xl bg-gradient-to-tr from-blue-600 to-cyan-500 p-[1px]">
-                <div className="w-full h-full bg-slate-950 rounded-[11px] flex items-center justify-center font-extrabold text-cyan-400">
-                  AV
-                </div>
-              </div>
+            <a href="#hero" className="flex items-center text-slate-100 font-bold text-xl">
               <span className="font-bold text-slate-100">{PERSONAL_INFO.name}</span>
             </a>
             <p className="text-sm text-slate-400 max-w-sm leading-relaxed">
