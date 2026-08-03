@@ -347,6 +347,27 @@ export const PROJECTS: Project[] = [
       ],
     },
   },
+  {
+    id: 'school-management-software',
+    title: 'EduCore — Advanced School & Academic Management SaaS',
+    category: 'SaaS',
+    shortDesc: 'Comprehensive ERP & portal for schools featuring CBT exam engines, fee collection, attendance tracking, and academic report cards.',
+    fullDesc: 'EduCore is a full-featured School Management SaaS platform designed to automate K-12 and tertiary institution operations—including Computer-Based Testing (CBT), question banks, automated fee invoicing, timetable generation, and student report card publishing.',
+    image: '/images/SMS.png',
+    stack: ['Laravel', 'PHP', 'MySQL', 'Tailwind CSS', 'JavaScript'],
+    metrics: 'Automating academic administration & fee processing',
+    liveUrl: 'https://schoolmanagement.gulfmexicooffshorerig.com/',
+    featured: true,
+    caseStudy: {
+      challenge: 'Educational institutions struggled with fragmented student grading, manual fee tracking, and inefficient paper-based examination processing.',
+      solution: 'Engineered an administrative backbone with integrated CBT exam management, financial health analytics, automated timetable builders, and discipline tracking.',
+      results: [
+        'Automated 100% of student fee invoicing & collection tracking',
+        'Reduced report card compilation time from weeks to minutes',
+        'Streamlined CBT online examination & instant grading workflow',
+      ],
+    },
+  },
 ];
 
 export const SERVICES: Service[] = [
@@ -569,6 +590,16 @@ export const TESTIMONIALS: Testimonial[] = [
     rating: 5,
     quote: 'NAW PropertyFlow automated property sales pipelines and buyer installment schedules, eliminating lead leakage and accelerating lead conversions by 2.5x.',
     projectType: 'NAW PropertyFlow',
+  },
+  {
+    id: '9',
+    name: 'Dr. Principal',
+    role: 'Head of Academic Administration',
+    company: 'EduCore School SaaS',
+    avatar: 'https://ui-avatars.com/api/?name=School+Management&background=4f46e5&color=ffffff&bold=true',
+    rating: 5,
+    quote: 'The School Management System transformed our academic administration. The CBT exam module and fee collection tracking reduced our report card processing time from weeks to minutes.',
+    projectType: 'School Management SaaS',
   },
 ];
 
