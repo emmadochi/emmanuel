@@ -132,20 +132,24 @@ export default function Hero({ onOpenCalendly }: HeroProps) {
               </a>
 
               <a
-                href="#contact"
+                href={PERSONAL_INFO.whatsappLinks.letsBuild}
+                target="_blank"
+                rel="noopener noreferrer"
                 className="inline-flex items-center justify-center px-7 py-4 text-sm font-bold text-slate-200 hover:text-white bg-slate-900/90 hover:bg-slate-800 border border-slate-700/80 rounded-xl transition-all shadow-md hover:scale-[1.02] space-x-2"
               >
                 <Sparkles className="w-4 h-4 text-cyan-400" />
                 <span>Let's Build Something</span>
               </a>
 
-              <button
-                onClick={onOpenCalendly}
+              <a
+                href={PERSONAL_INFO.whatsappLinks.bookCall}
+                target="_blank"
+                rel="noopener noreferrer"
                 className="inline-flex items-center justify-center px-5 py-4 text-sm font-medium text-slate-400 hover:text-slate-200 bg-transparent hover:bg-slate-900/60 rounded-xl transition-all border border-slate-800/40 space-x-2"
               >
                 <Calendar className="w-4 h-4 text-purple-400" />
                 <span>Book 15-min Call</span>
-              </button>
+              </a>
             </div>
           </motion.div>
 

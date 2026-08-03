@@ -71,6 +71,10 @@ export const PERSONAL_INFO = {
     whatsapp: 'https://wa.me/2349042988676',
     email: 'mailto:emmadochi@gmail.com',
   },
+  whatsappLinks: {
+    bookCall: 'https://wa.me/2349042988676?text=' + encodeURIComponent('Hi Emmanuel, I would like to book a strategy call with you regarding my project.'),
+    letsBuild: 'https://wa.me/2349042988676?text=' + encodeURIComponent('Hi Emmanuel, I saw your portfolio and I would like to discuss building a project together.'),
+  },
   heroRoles: [
     'Full Stack Developer',
     'Mobile App Developer',

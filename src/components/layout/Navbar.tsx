@@ -101,16 +101,20 @@ export default function Navbar({ onOpenCalendly }: NavbarProps) {
 
             {/* Desktop Right Action Buttons */}
             <div className="hidden md:flex items-center space-x-3">
-              <button
-                onClick={onOpenCalendly}
+              <a
+                href={PERSONAL_INFO.whatsappLinks.bookCall}
+                target="_blank"
+                rel="noopener noreferrer"
                 className="flex items-center space-x-2 px-3.5 py-2 text-xs font-semibold text-slate-300 hover:text-white bg-slate-800/60 hover:bg-slate-800 border border-slate-700/60 rounded-xl transition-all shadow-sm group"
               >
                 <Calendar className="w-3.5 h-3.5 text-blue-400 group-hover:rotate-12 transition-transform" />
                 <span>Book Call</span>
-              </button>
+              </a>
 
               <a
-                href="#contact"
+                href={PERSONAL_INFO.whatsappLinks.letsBuild}
+                target="_blank"
+                rel="noopener noreferrer"
                 className="relative inline-flex items-center justify-center p-0.5 overflow-hidden text-xs font-medium rounded-xl group bg-gradient-to-br from-blue-500 via-cyan-500 to-purple-600 group-hover:from-blue-500 group-hover:to-purple-600 hover:text-white text-white shadow-lg shadow-blue-500/25 transition-all duration-300 hover:scale-105"
               >
                 <span className="relative px-4 py-2 transition-all ease-in duration-75 bg-slate-950 rounded-[10px] group-hover:bg-opacity-0 flex items-center space-x-1.5">
@@ -157,18 +161,20 @@ export default function Navbar({ onOpenCalendly }: NavbarProps) {
                 </a>
               ))}
               <div className="pt-2 border-t border-slate-800/80 flex flex-col space-y-2">
-                <button
-                  onClick={() => {
-                    setMobileMenuOpen(false);
-                    onOpenCalendly();
-                  }}
+                <a
+                  href={PERSONAL_INFO.whatsappLinks.bookCall}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  onClick={() => setMobileMenuOpen(false)}
                   className="w-full py-3 rounded-xl bg-slate-900 border border-slate-800 text-slate-200 text-sm font-semibold flex items-center justify-center space-x-2"
                 >
                   <Calendar className="w-4 h-4 text-blue-400" />
                   <span>Book a Strategy Call</span>
-                </button>
+                </a>
                 <a
-                  href="#contact"
+                  href={PERSONAL_INFO.whatsappLinks.letsBuild}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   onClick={() => setMobileMenuOpen(false)}
                   className="w-full py-3 rounded-xl bg-gradient-to-r from-blue-600 to-cyan-500 text-white text-sm font-semibold flex items-center justify-center space-x-2 shadow-lg shadow-blue-500/20"
                 >

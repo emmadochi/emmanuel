@@ -134,13 +134,15 @@ export default function Contact({ onOpenCalendly, selectedServicePreset }: Conta
                 <p className="text-xs text-slate-300">
                   Select a convenient slot on my calendar for a 1-on-1 strategy call.
                 </p>
-                <button
-                  onClick={onOpenCalendly}
+                <a
+                  href={PERSONAL_INFO.whatsappLinks.bookCall}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="w-full py-3 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-bold text-xs shadow-lg shadow-blue-500/25 transition-all flex items-center justify-center space-x-2"
                 >
                   <span>Book Strategy Call</span>
                   <Sparkles className="w-4 h-4 text-cyan-300" />
-                </button>
+                </a>
               </div>
 
               {/* Social Icons Bar */}
